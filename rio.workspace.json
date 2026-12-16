@@ -1,0 +1,5 @@
+{
+  "$schema": ".rio/schemas/workspace.schema.json",
+  "format": 1,
+  "name": "rio-ws"
+}

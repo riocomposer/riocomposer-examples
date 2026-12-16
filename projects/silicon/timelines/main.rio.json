@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "markers": [
+    {
+      "id": "uk",
+      "at": 8.333333,
+      "note": "then the UK",
+      "cue": {
+        "focus": "GB"
+      }
+    },
+    {
+      "id": "brazil-again",
+      "at": 10.5,
+      "cue": {
+        "focus": "BR"
+      }
+    },
+    {
+      "id": "uk-again",
+      "at": 13,
+      "cue": {
+        "focus": "GB"
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 15,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "clips": [
+        {
+          "id": "map",
+          "module": "world",
+          "start": 0,
+          "duration": 15,
+          "params": {
+            "focus": {
+              "follow": "cues",
+              "transition": 1.2,
+              "initial": "world"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "label",
+          "module": "text",
+          "start": {
+            "at": "marker:brazil",
+            "offset": -1.266667
+          },
+          "duration": 2.5,
+          "params": {
+            "text": "Brazil",
+            "x": 900,
+            "y": 800
+          }
+        }
+      ]
+    }
+  ]
+}

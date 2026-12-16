@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "format": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991,
+      "description": "The file format version."
+    },
+    "name": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991
+    },
+    "height": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "timeline": {
+      "type": "string",
+      "description": "The main timeline, relative to the project folder."
+    },
+    "script": {
+      "description": "The narration script, relative to the project folder.",
+      "type": "string"
+    },
+    "words": {
+      "description": "Timed words of the narration, relative to the project folder.",
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "name",
+    "width",
+    "height",
+    "fps",
+    "timeline"
+  ],
+  "additionalProperties": false
+}

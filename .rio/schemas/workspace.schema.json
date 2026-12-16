@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "format": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991,
+      "description": "The file format version."
+    },
+    "name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "name"
+  ],
+  "additionalProperties": false
+}
