@@ -1,0 +1,20 @@
+{
+  "title": "An agent outside Rio changes the title, after you approve it",
+  "steps": [
+    {
+      "do": "run",
+      "command": "timeline.setParam",
+      "args": { "clipId": "title", "name": "text", "value": "Changed from Claude Code" },
+      "asAgent": true,
+      "wait": false
+    },
+    { "expect": "visible", "target": { "role": "region", "name": "Agent requests" } },
+    { "expect": "text", "target": { "role": "region", "name": "Agent requests" }, "contains": "Set \"text\" of clip \"title\"" },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=title].params.text", "equals": "Ask Claude Code to change me" },
+    { "do": "screenshot", "name": "card", "in": { "role": "region", "name": "Agent requests" } },
+    { "do": "click", "target": { "role": "button", "name": "OK", "in": { "role": "region", "name": "Agent requests" } } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=title].params.text", "equals": "Changed from Claude Code" },
+    { "expect": "hidden", "target": { "role": "region", "name": "Agent requests" } },
+    { "expect": "noErrors" }
+  ]
+}

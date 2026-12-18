@@ -32,6 +32,7 @@ Modules are code, so Rio asks before it runs this workspace's (the app asks once
 | [`shader-modules`](projects/shader-modules) | Your own GLSL modules: a generator, an effect and a transition |
 | [`html-clips`](projects/html-clips) | HTML pages as clips: CSS variables, `data-rio-text`, CSS animations |
 | [`hyperframes-page`](projects/hyperframes-page) | An unchanged HyperFrames page with its own GSAP timeline, as a clip |
+| [`agent-over-mcp`](projects/agent-over-mcp) | Claude Code (or any MCP client) editing a project through Rio's commands, with your OK |
 | [`b1-moving-square`](projects/b1-moving-square) | Benchmark B1, the moving square, built natively for the HyperFrames comparison |
 | [`b2-explainer-beat`](projects/b2-explainer-beat) | Benchmark B2, a 30 s title, growing bar chart and closing line (no narration yet) |
 
@@ -51,4 +52,4 @@ Every Rio feature gets a demo here when it lands. From this folder:
 
 ## Scenarios
 
-A `scenario.json` lists steps. Each is something to do (`click`, `drag`, `press`, `type`, `fill`, `run` a command, `screenshot`) or to expect (`visible`, `text`, `command`, `file`, `model`, `noErrors`). Elements are named as a person would name them: `{ "role": "button", "name": "title", "in": { "widget": "rio.timeline" } }`. `model` scripts the agent's replies, so a scenario can test what the agent does without a real model. These demos have one: `html-clips`, `keyframes`, `adjustment-clips` and `anchors-and-markers` (the agent adds a marker after you approve it).
+A `scenario.json` lists steps. Each is something to do (`click`, `drag`, `press`, `type`, `fill`, `run` a command, `screenshot`) or to expect (`visible`, `text`, `command`, `file`, `model`, `noErrors`). Elements are named as a person would name them: `{ "role": "button", "name": "title", "in": { "widget": "rio.timeline" } }`. `model` scripts the agent's replies, so a scenario can test what the agent does without a real model. These demos have one: `html-clips`, `keyframes`, `adjustment-clips`, `anchors-and-markers` (the agent adds a marker after you approve it) and `agent-over-mcp` (an outside agent's change waits for OK; a `run` step with `"wait": false` goes on while the call waits).
