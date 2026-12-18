@@ -1,0 +1,27 @@
+{
+  "title": "The chat names its backend, offers to connect a provider, and still asks before an edit",
+  "model": [
+    {
+      "text": "Making the background longer.",
+      "tools": [{ "name": "riocomposer_run_command", "input": { "id": "timeline.updateClip", "args": { "clipId": "bg", "changes": { "duration": 6 } } } }]
+    },
+    { "text": "Done: the background now runs 6 seconds." }
+  ],
+  "steps": [
+    { "expect": "visible", "target": { "role": "button", "name": "pi", "exact": false, "in": { "part": "right" } } },
+    { "do": "click", "target": { "role": "button", "name": "pi", "exact": false, "in": { "part": "right" } } },
+    { "do": "fill", "target": { "role": "searchbox" }, "text": "provider" },
+    { "expect": "visible", "target": { "role": "button", "name": "Connect a provider or log in…" } },
+    { "do": "press", "key": "Escape" },
+    { "do": "click", "target": { "role": "textbox", "in": { "part": "right" } } },
+    { "do": "type", "text": "Make the background 1 second longer" },
+    { "do": "press", "key": "Enter" },
+    { "expect": "visible", "target": { "role": "button", "name": "OK", "in": { "part": "right" } } },
+    { "do": "screenshot", "name": "approval-card", "in": { "part": "right" } },
+    { "do": "click", "target": { "role": "button", "name": "OK", "in": { "part": "right" } } },
+    { "do": "idle", "timeoutMs": 15000 },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=bg].duration", "equals": 6 },
+    { "expect": "visible", "target": { "text": "the background now runs 6 seconds", "in": { "part": "right" } } },
+    { "expect": "noErrors" }
+  ]
+}

@@ -33,6 +33,7 @@ Modules are code, so Rio asks before it runs this workspace's (the app asks once
 | [`html-clips`](projects/html-clips) | HTML pages as clips: CSS variables, `data-rio-text`, CSS animations |
 | [`hyperframes-page`](projects/hyperframes-page) | An unchanged HyperFrames page with its own GSAP timeline, as a clip |
 | [`agent-over-mcp`](projects/agent-over-mcp) | Claude Code (or any MCP client) editing a project through Rio's commands, with your OK |
+| [`agent-backends`](projects/agent-backends) | The chat on pi, Claude Code or Codex, chosen by `agent.backend`; the same window on each |
 | [`b1-moving-square`](projects/b1-moving-square) | Benchmark B1, the moving square, built natively for the HyperFrames comparison |
 | [`b2-explainer-beat`](projects/b2-explainer-beat) | Benchmark B2, a 30 s title, growing bar chart and closing line (no narration yet) |
 

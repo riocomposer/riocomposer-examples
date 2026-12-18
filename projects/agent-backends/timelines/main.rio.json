@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 2,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#000000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 1,
+          "duration": 4,
+          "params": {
+            "text": "agent-backends",
+            "x": 160,
+            "y": 480,
+            "size": 120,
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.6,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
