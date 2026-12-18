@@ -1,0 +1,200 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "slides",
+      "clips": [
+        {
+          "id": "one",
+          "module": "rect",
+          "start": 0.0,
+          "duration": 2.5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#1f6feb"
+          }
+        },
+        {
+          "id": "two",
+          "module": "rect",
+          "start": 2.5,
+          "duration": 2.5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#d2a8ff"
+          },
+          "transition": {
+            "module": "crossfade",
+            "duration": 0.8
+          }
+        },
+        {
+          "id": "three",
+          "module": "rect",
+          "start": 5.0,
+          "duration": 2.5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#3fb950"
+          },
+          "transition": {
+            "module": "wipe",
+            "duration": 0.8
+          }
+        },
+        {
+          "id": "four",
+          "module": "rect",
+          "start": 7.5,
+          "duration": 2.5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#ff7b72"
+          },
+          "transition": {
+            "module": "wipe",
+            "duration": 1.0,
+            "params": {
+              "angle": 90,
+              "softness": 0.3
+            }
+          }
+        },
+        {
+          "id": "five",
+          "module": "rect",
+          "start": 10.0,
+          "duration": 2.5,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#ffb020"
+          },
+          "transition": {
+            "module": "slide",
+            "duration": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-one",
+      "clips": [
+        {
+          "id": "name-one",
+          "module": "text",
+          "start": 0.3,
+          "duration": 2.2,
+          "params": {
+            "text": "Clip one",
+            "x": 160,
+            "y": 460,
+            "size": 110,
+            "weight": 800,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-two",
+      "clips": [
+        {
+          "id": "name-two",
+          "module": "text",
+          "start": 3.4,
+          "duration": 1.6,
+          "params": {
+            "text": "crossfade",
+            "x": 160,
+            "y": 460,
+            "size": 110,
+            "weight": 800,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-three",
+      "clips": [
+        {
+          "id": "name-three",
+          "module": "text",
+          "start": 5.9,
+          "duration": 1.6,
+          "params": {
+            "text": "wipe",
+            "x": 160,
+            "y": 460,
+            "size": 110,
+            "weight": 800,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-four",
+      "clips": [
+        {
+          "id": "name-four",
+          "module": "text",
+          "start": 8.4,
+          "duration": 1.6,
+          "params": {
+            "text": "wipe, angle 90, softness 0.3",
+            "x": 160,
+            "y": 460,
+            "size": 110,
+            "weight": 800,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-five",
+      "clips": [
+        {
+          "id": "name-five",
+          "module": "text",
+          "start": 10.9,
+          "duration": 1.6,
+          "params": {
+            "text": "slide",
+            "x": 160,
+            "y": 460,
+            "size": 110,
+            "weight": 800,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 12.5,
+          "params": {
+            "text": "transitions: each clip arrives over the one before it on its track",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#0b0b0f",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

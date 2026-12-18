@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "scene",
+      "clips": [
+        {
+          "id": "plasma",
+          "module": "plasma",
+          "start": 0,
+          "duration": 4,
+          "params": {}
+        },
+        {
+          "id": "plasma-warm",
+          "module": "plasma",
+          "start": 4,
+          "duration": 4,
+          "params": {
+            "tint": "#ff7b2e",
+            "density": 3,
+            "speed": 1.2
+          },
+          "transition": {
+            "module": "iris",
+            "duration": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0.5,
+          "duration": 7,
+          "params": {
+            "text": "Shaders: generator, effect, transition",
+            "x": 160,
+            "y": 440,
+            "size": 96,
+            "weight": 800
+          },
+          "effects": [
+            {
+              "module": "ripple",
+              "params": {
+                "amount": {
+                  "keyframes": [
+                    {
+                      "t": 0,
+                      "value": 1
+                    },
+                    {
+                      "t": 1.5,
+                      "value": 0,
+                      "ease": "out"
+                    },
+                    {
+                      "t": 3.5,
+                      "value": 0
+                    },
+                    {
+                      "t": 4.5,
+                      "value": 1,
+                      "ease": "inOut"
+                    },
+                    {
+                      "t": 6,
+                      "value": 0,
+                      "ease": "out"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "note",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "plasma (generator) \u00b7 ripple on the title (effect, amount keyframed) \u00b7 iris at 4 s (transition)",
+            "x": 120,
+            "y": 980,
+            "size": 40,
+            "color": "#ffffff",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

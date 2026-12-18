@@ -1,0 +1,289 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boxes-box-contain",
+      "clips": [
+        {
+          "id": "box-contain",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 152,
+            "y": 232,
+            "width": 436,
+            "height": 436,
+            "color": "#30363d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boxes-box-cover",
+      "clips": [
+        {
+          "id": "box-cover",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 712,
+            "y": 232,
+            "width": 436,
+            "height": 436,
+            "color": "#30363d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boxes-box-fill",
+      "clips": [
+        {
+          "id": "box-fill",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 1272,
+            "y": 232,
+            "width": 436,
+            "height": 436,
+            "color": "#30363d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pictures-pic-contain",
+      "clips": [
+        {
+          "id": "pic-contain",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 170,
+            "y": 250,
+            "width": 400,
+            "height": 400,
+            "fit": "contain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pictures-pic-cover",
+      "clips": [
+        {
+          "id": "pic-cover",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 730,
+            "y": 250,
+            "width": 400,
+            "height": 400,
+            "fit": "cover"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pictures-pic-fill",
+      "clips": [
+        {
+          "id": "pic-fill",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 1290,
+            "y": 250,
+            "width": 400,
+            "height": 400,
+            "fit": "fill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "clips": [
+        {
+          "id": "star",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/star.svg",
+            "x": 1640,
+            "y": 820,
+            "width": 180,
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 6,
+                  "value": 360
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0.6
+                },
+                {
+                  "t": 3,
+                  "value": 1.1,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 6,
+                  "value": 0.6,
+                  "ease": "inOut"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-contain",
+      "clips": [
+        {
+          "id": "name-contain",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "fit: \"contain\"",
+            "x": 170,
+            "y": 700,
+            "size": 44,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-cover",
+      "clips": [
+        {
+          "id": "name-cover",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "fit: \"cover\"",
+            "x": 730,
+            "y": 700,
+            "size": 44,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-fill",
+      "clips": [
+        {
+          "id": "name-fill",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "fit: \"fill\"",
+            "x": 1290,
+            "y": 700,
+            "size": 44,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "image: one picture, three fits; a project asset spinning (bottom right)",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "adjust",
+      "name": "adjust",
+      "clips": [
+        {
+          "id": "grade1",
+          "module": "grade",
+          "start": 1.433333,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "adjust2",
+      "name": "adjust",
+      "clips": [
+        {
+          "id": "grade2",
+          "module": "grade",
+          "start": 1.433333,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "adjust3",
+      "name": "adjust",
+      "clips": [
+        {
+          "id": "grade3",
+          "module": "grade",
+          "start": 1.433333,
+          "duration": 3
+        }
+      ]
+    }
+  ]
+}

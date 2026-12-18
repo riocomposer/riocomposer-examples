@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0d1b2a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "html",
+      "clips": [
+        {
+          "id": "title",
+          "module": "title-card",
+          "start": 0,
+          "duration": 4,
+          "params": {
+            "heading": "HTML clips in Rio",
+            "kicker": "Pages as clips",
+            "lift": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": -240
+                },
+                {
+                  "t": 1,
+                  "value": 120,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1
+                }
+              ]
+            }
+          },
+          "effects": [
+            {
+              "module": "blur",
+              "params": {
+                "radius": {
+                  "keyframes": [
+                    {
+                      "t": 0,
+                      "value": 18
+                    },
+                    {
+                      "t": 0.8,
+                      "value": 0,
+                      "ease": "out"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "share",
+          "module": "share-bar",
+          "start": 4,
+          "duration": 4,
+          "params": {
+            "share": {
+              "bind": "clip.time",
+              "map": {
+                "from": [
+                  0.6,
+                  2.6
+                ],
+                "to": [
+                  0,
+                  0.62
+                ]
+              }
+            }
+          },
+          "transition": {
+            "module": "wipe",
+            "duration": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "note",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "modules/title-card.html and modules/share-bar.html: params arrive as CSS variables and data-rio-text",
+            "x": 120,
+            "y": 980,
+            "size": 32,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

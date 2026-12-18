@@ -1,0 +1,175 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "clips": [
+        {
+          "id": "chart",
+          "module": "bar-chart",
+          "start": 0.5,
+          "duration": 6.5,
+          "params": {
+            "x": 160,
+            "y": 260,
+            "width": 1100,
+            "height": 620,
+            "values": [
+              12,
+              31,
+              18,
+              44,
+              27
+            ],
+            "labels": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu",
+              "Fri"
+            ],
+            "progress": {
+              "bind": "clip.time",
+              "map": {
+                "from": [
+                  0,
+                  2.5
+                ],
+                "to": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "others-badge",
+      "clips": [
+        {
+          "id": "badge",
+          "module": "badge",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "label": "Own",
+            "x": 1460,
+            "y": 240,
+            "size": 260
+          }
+        }
+      ]
+    },
+    {
+      "id": "others-spinner",
+      "clips": [
+        {
+          "id": "spinner",
+          "module": "spinner",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "x": 1510,
+            "y": 640,
+            "size": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "workspace and project modules, written in TypeScript",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-chart-label",
+      "clips": [
+        {
+          "id": "chart-label",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "modules/bar-chart.ts (workspace)",
+            "x": 160,
+            "y": 170,
+            "size": 36,
+            "color": "#58a6ff",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-badge-label",
+      "clips": [
+        {
+          "id": "badge-label",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "badge: this project shadows the workspace's",
+            "x": 1300,
+            "y": 170,
+            "size": 30,
+            "color": "#ffb020",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-spinner-label",
+      "clips": [
+        {
+          "id": "spinner-label",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "spinner: dynamic",
+            "x": 1470,
+            "y": 840,
+            "size": 30,
+            "color": "#3fb950",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

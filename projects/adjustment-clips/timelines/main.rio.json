@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "picture",
+      "clips": [
+        {
+          "id": "landscape",
+          "module": "image",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "src": "assets/landscape.svg",
+            "width": 1920,
+            "height": 1080,
+            "fit": "cover"
+          }
+        }
+      ]
+    },
+    {
+      "id": "below",
+      "clips": [
+        {
+          "id": "below",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "Below the adjustment",
+            "x": 160,
+            "y": 160,
+            "size": 88,
+            "weight": 800,
+            "color": "#ffd66b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adjust",
+      "clips": [
+        {
+          "id": "black-and-white",
+          "module": "grade",
+          "start": 1.5,
+          "duration": 2.5,
+          "params": {
+            "saturation": 0,
+            "contrast": 1.15
+          }
+        },
+        {
+          "id": "soften",
+          "module": "blur",
+          "start": 5,
+          "duration": 2.5,
+          "params": {
+            "radius": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 1,
+                  "value": 16,
+                  "ease": "out"
+                },
+                {
+                  "t": 2.5,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "above",
+      "clips": [
+        {
+          "id": "above",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "Above it: never touched",
+            "x": 160,
+            "y": 860,
+            "size": 72,
+            "weight": 800,
+            "color": "#ff5470"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "when-grade",
+          "module": "text",
+          "start": 1.5,
+          "duration": 2.5,
+          "params": {
+            "text": "grade (saturation 0) as a clip, 1.5–4 s",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#ffffff",
+            "weight": 500
+          }
+        },
+        {
+          "id": "when-blur",
+          "module": "text",
+          "start": 5,
+          "duration": 2.5,
+          "params": {
+            "text": "blur as a clip, radius keyframed, 5–7.5 s",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#ffffff",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

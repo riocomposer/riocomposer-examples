@@ -1,0 +1,230 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pictures-blur",
+      "clips": [
+        {
+          "id": "blur",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 120,
+            "y": 130,
+            "width": 700
+          },
+          "effects": [
+            {
+              "module": "blur",
+              "params": {
+                "radius": {
+                  "keyframes": [
+                    {
+                      "t": 0,
+                      "value": 0
+                    },
+                    {
+                      "t": 1.5,
+                      "value": 24,
+                      "ease": "inOut"
+                    },
+                    {
+                      "t": 3,
+                      "value": 0,
+                      "ease": "inOut"
+                    },
+                    {
+                      "t": 4.5,
+                      "value": 24,
+                      "ease": "inOut"
+                    },
+                    {
+                      "t": 6,
+                      "value": 0,
+                      "ease": "inOut"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pictures-vignette",
+      "clips": [
+        {
+          "id": "vignette",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 1040,
+            "y": 130,
+            "width": 700
+          },
+          "effects": [
+            {
+              "module": "vignette",
+              "params": {
+                "amount": 0.9,
+                "softness": 0.6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pictures-grade",
+      "clips": [
+        {
+          "id": "grade",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 120,
+            "y": 640,
+            "width": 700
+          },
+          "effects": [
+            {
+              "module": "grade",
+              "params": {
+                "saturation": 0,
+                "contrast": 1.2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pictures-stacked",
+      "clips": [
+        {
+          "id": "stacked",
+          "module": "image",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "src": "assets/landscape.svg",
+            "x": 1040,
+            "y": 640,
+            "width": 700
+          },
+          "effects": [
+            {
+              "module": "grade",
+              "params": {
+                "saturation": 1.8,
+                "brightness": 0.05
+              }
+            },
+            {
+              "module": "blur",
+              "params": {
+                "radius": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "labels-name-blur",
+      "clips": [
+        {
+          "id": "name-blur",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "blur, radius keyframed",
+            "x": 120,
+            "y": 70,
+            "size": 40,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-vignette",
+      "clips": [
+        {
+          "id": "name-vignette",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "vignette",
+            "x": 1040,
+            "y": 70,
+            "size": 40,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-grade",
+      "clips": [
+        {
+          "id": "name-grade",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "grade: saturation 0",
+            "x": 120,
+            "y": 580,
+            "size": 40,
+            "weight": 600
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-stacked",
+      "clips": [
+        {
+          "id": "name-stacked",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "grade, then blur",
+            "x": 1040,
+            "y": 580,
+            "size": 40,
+            "weight": 600
+          }
+        }
+      ]
+    }
+  ]
+}

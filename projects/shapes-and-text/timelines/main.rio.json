@@ -1,0 +1,137 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shapes-card",
+      "clips": [
+        {
+          "id": "card",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 160,
+            "y": 160,
+            "width": 760,
+            "height": 420,
+            "radius": 32,
+            "color": "#1f6feb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shapes-square",
+      "clips": [
+        {
+          "id": "square",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 1060,
+            "y": 160,
+            "width": 300,
+            "height": 300,
+            "color": "#ff5470"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shapes-pill",
+      "clips": [
+        {
+          "id": "pill",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 1420,
+            "y": 250,
+            "width": 340,
+            "height": 120,
+            "radius": 60,
+            "color": "#ffb020"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text-heading",
+      "clips": [
+        {
+          "id": "heading",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "Rectangles\nand text",
+            "x": 220,
+            "y": 230,
+            "size": 104,
+            "weight": 800
+          }
+        }
+      ]
+    },
+    {
+      "id": "text-centred",
+      "clips": [
+        {
+          "id": "centred",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "A block of text\nwith align: center\nand lineHeight 1.4",
+            "x": 1080,
+            "y": 560,
+            "size": 48,
+            "weight": 300,
+            "align": "center",
+            "lineHeight": 1.4,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text-serif",
+      "clips": [
+        {
+          "id": "serif",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "font: Georgia, serif",
+            "x": 160,
+            "y": 720,
+            "size": 64,
+            "font": "Georgia, serif",
+            "weight": 400,
+            "color": "#ffb020"
+          }
+        }
+      ]
+    }
+  ]
+}

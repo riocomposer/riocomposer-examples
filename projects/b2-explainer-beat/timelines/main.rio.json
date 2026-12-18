@@ -1,0 +1,873 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 30,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "title-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "Where cement is made",
+            "x": 160,
+            "y": {
+              "keyframes": [
+                {
+                  "t": 0.3,
+                  "value": 440
+                },
+                {
+                  "t": 1.1,
+                  "value": 400,
+                  "ease": "out"
+                }
+              ]
+            },
+            "size": 120,
+            "weight": 700,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.3,
+                  "value": 0
+                },
+                {
+                  "t": 1.1,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 7.4,
+                  "value": 1
+                },
+                {
+                  "t": 8,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "title-subtitle",
+      "clips": [
+        {
+          "id": "subtitle",
+          "module": "text",
+          "start": 1,
+          "duration": 7,
+          "params": {
+            "text": "One material, and one country making most of it",
+            "x": 160,
+            "y": 580,
+            "size": 48,
+            "weight": 500,
+            "color": "#8b949e",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.8,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 6.4,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chart-title",
+      "clips": [
+        {
+          "id": "chart-title",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "Cement made in 2023, million tonnes (approx.)",
+            "x": 160,
+            "y": 150,
+            "size": 48,
+            "weight": 600,
+            "color": "#8b949e",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.8,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-0-label-0",
+      "clips": [
+        {
+          "id": "label-0",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "China",
+            "x": 160,
+            "y": 312,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.6,
+                  "value": 0
+                },
+                {
+                  "t": 1.4,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-0-bar-0",
+      "clips": [
+        {
+          "id": "bar-0",
+          "module": "rect",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "x": 560,
+            "y": 300,
+            "height": 80,
+            "radius": 10,
+            "color": "#ff5a36",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 1.0,
+                  "value": 1
+                },
+                {
+                  "t": 2.0,
+                  "value": 1050,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.6,
+                  "value": 0
+                },
+                {
+                  "t": 1.4,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-0-value-0",
+      "clips": [
+        {
+          "id": "value-0",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "2,100",
+            "x": 1634,
+            "y": 312,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.8,
+                  "value": 0
+                },
+                {
+                  "t": 2.6,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-1-label-1",
+      "clips": [
+        {
+          "id": "label-1",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "India",
+            "x": 160,
+            "y": 442,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.8000000000000003,
+                  "value": 0
+                },
+                {
+                  "t": 2.6000000000000005,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-1-bar-1",
+      "clips": [
+        {
+          "id": "bar-1",
+          "module": "rect",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "x": 560,
+            "y": 430,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 2.2,
+                  "value": 1
+                },
+                {
+                  "t": 3.2,
+                  "value": 205,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 1.8000000000000003,
+                  "value": 0
+                },
+                {
+                  "t": 2.6000000000000005,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-1-value-1",
+      "clips": [
+        {
+          "id": "value-1",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "410",
+            "x": 789,
+            "y": 442,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 3.0,
+                  "value": 0
+                },
+                {
+                  "t": 3.8,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-2-label-2",
+      "clips": [
+        {
+          "id": "label-2",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "Vietnam",
+            "x": 160,
+            "y": 572,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 3.0,
+                  "value": 0
+                },
+                {
+                  "t": 3.8,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-2-bar-2",
+      "clips": [
+        {
+          "id": "bar-2",
+          "module": "rect",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "x": 560,
+            "y": 560,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 3.4,
+                  "value": 1
+                },
+                {
+                  "t": 4.4,
+                  "value": 60,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 3.0,
+                  "value": 0
+                },
+                {
+                  "t": 3.8,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-2-value-2",
+      "clips": [
+        {
+          "id": "value-2",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "120",
+            "x": 644,
+            "y": 572,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 4.2,
+                  "value": 0
+                },
+                {
+                  "t": 5.0,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-3-label-3",
+      "clips": [
+        {
+          "id": "label-3",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "United States",
+            "x": 160,
+            "y": 702,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 4.199999999999999,
+                  "value": 0
+                },
+                {
+                  "t": 4.999999999999999,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-3-bar-3",
+      "clips": [
+        {
+          "id": "bar-3",
+          "module": "rect",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "x": 560,
+            "y": 690,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 4.6,
+                  "value": 1
+                },
+                {
+                  "t": 5.6,
+                  "value": 46,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 4.199999999999999,
+                  "value": 0
+                },
+                {
+                  "t": 4.999999999999999,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-3-value-3",
+      "clips": [
+        {
+          "id": "value-3",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "93",
+            "x": 630,
+            "y": 702,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 5.3999999999999995,
+                  "value": 0
+                },
+                {
+                  "t": 6.199999999999999,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-4-label-4",
+      "clips": [
+        {
+          "id": "label-4",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "T\u00fcrkiye",
+            "x": 160,
+            "y": 832,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 5.3999999999999995,
+                  "value": 0
+                },
+                {
+                  "t": 6.199999999999999,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-4-bar-4",
+      "clips": [
+        {
+          "id": "bar-4",
+          "module": "rect",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "x": 560,
+            "y": 820,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 5.8,
+                  "value": 1
+                },
+                {
+                  "t": 6.8,
+                  "value": 42,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 5.3999999999999995,
+                  "value": 0
+                },
+                {
+                  "t": 6.199999999999999,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "row-4-value-4",
+      "clips": [
+        {
+          "id": "value-4",
+          "module": "text",
+          "start": 8,
+          "duration": 16,
+          "params": {
+            "text": "85",
+            "x": 626,
+            "y": 832,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.6,
+                  "value": 0
+                },
+                {
+                  "t": 7.3999999999999995,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 15.4,
+                  "value": 1
+                },
+                {
+                  "t": 16,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "clips": [
+        {
+          "id": "closing",
+          "module": "text",
+          "start": 24,
+          "duration": 6,
+          "params": {
+            "text": "China alone makes more than half of it.",
+            "x": 160,
+            "y": 480,
+            "size": 88,
+            "weight": 700,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.3,
+                  "value": 0
+                },
+                {
+                  "t": 1.1,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.4,
+                  "value": 1
+                },
+                {
+                  "t": 6,
+                  "value": 0,
+                  "ease": "in"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

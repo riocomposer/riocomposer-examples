@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<script type="application/json" id="rio-module">
+{
+  "title": "Title card",
+  "description": "A heading on a card that lifts in, with a pulsing badge.",
+  "params": {
+    "heading": { "type": "string", "default": "The cheapest material on Earth" },
+    "kicker": { "type": "string", "default": "Chapter one" },
+    "accent": { "type": "string", "default": "#ffb020" },
+    "lift": { "type": "number", "default": 0, "description": "Pixels the card rises." }
+  }
+}
+</script>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; background: transparent; font-family: -apple-system, "Helvetica Neue", sans-serif; }
+  .card {
+    position: absolute; left: 160px; top: 380px; width: 1200px; padding: 48px 64px;
+    border-radius: 28px; background: rgba(255, 255, 255, 0.95); color: #111;
+    border-left: 24px solid var(--accent);
+    transform: translateY(calc(var(--lift) * -1px));
+  }
+  .kicker { margin: 0 0 8px; font-size: 32px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+  h1 { margin: 0; font-size: 84px; letter-spacing: -0.02em; }
+  /* A CSS background from the project's assets, pulsing with a CSS animation that Rio moves to the clip's time. */
+  .badge { position: absolute; right: 40px; top: -40px; width: 80px; height: 80px;
+    background: url(../assets/dot.svg) center / contain no-repeat; animation: pulse 0.8s ease-in-out infinite alternate; }
+  @keyframes pulse { from { transform: scale(0.7); } to { transform: scale(1.15); } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <p class="kicker" data-rio-text="kicker"></p>
+    <h1 data-rio-text="heading"></h1>
+    <div class="badge"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "markers": [
+    {
+      "id": "home",
+      "at": 8.6,
+      "note": "back to the middle",
+      "cue": {
+        "x": 860,
+        "width": 160,
+        "height": 160
+      }
+    }
+  ],
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 10,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "clips": [
+        {
+          "id": "square",
+          "module": "rect",
+          "start": 0,
+          "duration": 10,
+          "params": {
+            "y": 340,
+            "radius": 28,
+            "color": "#bc8cff",
+            "x": {
+              "follow": "cues",
+              "transition": 0.6,
+              "initial": 200
+            },
+            "width": {
+              "follow": "cues",
+              "transition": 0.6,
+              "initial": 160
+            },
+            "height": {
+              "follow": "cues",
+              "transition": 0.6,
+              "initial": 160
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 10,
+          "params": {
+            "text": "cues: markers give values; params that follow them move on each beat",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-script-note",
+      "clips": [
+        {
+          "id": "script-note",
+          "module": "text",
+          "start": 0,
+          "duration": 10,
+          "params": {
+            "text": "cues from script.md: left{x=200 …} · middle{x=760 …} · right{x=1520 …}; from the timeline: home{x=860 …}",
+            "x": 120,
+            "y": 980,
+            "size": 32,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

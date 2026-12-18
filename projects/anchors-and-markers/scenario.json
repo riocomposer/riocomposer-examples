@@ -1,0 +1,24 @@
+{
+  "title": "Markers, by the agent: it asks before adding one, and adds it on OK",
+  "model": [
+    {
+      "text": "Adding a marker at 2.5s.",
+      "tools": [{ "name": "riocomposer_run_command", "input": { "id": "timeline.addMarker", "args": { "at": 2.5 } } }]
+    },
+    { "text": "Added the marker at 2.5s." }
+  ],
+  "steps": [
+    { "do": "click", "target": { "role": "textbox", "in": { "part": "right" } } },
+    { "do": "type", "text": "Add a marker at 2.5s" },
+    { "do": "press", "key": "Enter" },
+    { "expect": "visible", "target": { "text": "Add a marker at 2.5s", "exact": true, "in": { "part": "right" }, "nth": 1 } },
+    { "do": "screenshot", "name": "approval-card", "in": { "part": "right" } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "markers", "notContains": "2.5" },
+    { "do": "click", "target": { "role": "button", "name": "OK", "in": { "part": "right" } } },
+    { "do": "idle", "timeoutMs": 15000 },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "markers", "contains": "\"at\":2.5" },
+    { "expect": "model", "contains": "markerId" },
+    { "expect": "visible", "target": { "text": "Added the marker at 2.5s.", "in": { "part": "right" } } },
+    { "expect": "noErrors" }
+  ]
+}

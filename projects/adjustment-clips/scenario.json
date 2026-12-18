@@ -1,0 +1,14 @@
+{
+  "title": "Adjustment clips: change the grade's saturation in the Inspector",
+  "steps": [
+    { "do": "click", "target": { "role": "button", "name": "black-and-white", "in": { "widget": "rio.timeline" } } },
+    { "do": "click", "target": { "role": "tab", "name": "Inspector" } },
+    { "do": "click", "target": { "role": "button", "name": "Edit saturation", "in": { "widget": "rio.inspector" } } },
+    { "do": "fill", "target": { "role": "spinbutton", "in": { "role": "group", "name": "saturation" } }, "text": "0.5" },
+    { "do": "press", "key": "Enter" },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=black-and-white].params.saturation", "equals": 0.5 },
+    { "do": "run", "command": "rio.seek", "args": { "time": 2 } },
+    { "do": "screenshot", "name": "half-grey", "in": { "widget": "rio.viewport" } },
+    { "expect": "noErrors" }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares-square-linear",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "square-linear",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 90,
+            "height": 90,
+            "radius": 12,
+            "color": "#58a6ff",
+            "y": 150,
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 420
+                },
+                {
+                  "t": 3.5,
+                  "value": 1560,
+                  "ease": "linear"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 0
+                },
+                {
+                  "t": 5.3,
+                  "value": 180,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 1
+                },
+                {
+                  "t": 4.5,
+                  "value": 1.6,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.3,
+                  "value": 1,
+                  "ease": "in"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.2,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares-square-in",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "square-in",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 90,
+            "height": 90,
+            "radius": 12,
+            "color": "#3fb950",
+            "y": 320,
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 420
+                },
+                {
+                  "t": 3.5,
+                  "value": 1560,
+                  "ease": "in"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 0
+                },
+                {
+                  "t": 5.3,
+                  "value": 180,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 1
+                },
+                {
+                  "t": 4.5,
+                  "value": 1.6,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.3,
+                  "value": 1,
+                  "ease": "in"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.2,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares-square-out",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "square-out",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 90,
+            "height": 90,
+            "radius": 12,
+            "color": "#d29922",
+            "y": 490,
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 420
+                },
+                {
+                  "t": 3.5,
+                  "value": 1560,
+                  "ease": "out"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 0
+                },
+                {
+                  "t": 5.3,
+                  "value": 180,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 1
+                },
+                {
+                  "t": 4.5,
+                  "value": 1.6,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.3,
+                  "value": 1,
+                  "ease": "in"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.2,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares-square-inOut",
+      "clips": [
+        {
+          "id": "square-inOut",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 90,
+            "height": 90,
+            "radius": 12,
+            "color": "#ff7b72",
+            "y": 660,
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 420
+                },
+                {
+                  "t": 3.5333,
+                  "value": 1560,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 0
+                },
+                {
+                  "t": 5.3,
+                  "value": 180,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 1
+                },
+                {
+                  "t": 4.5,
+                  "value": 1.6,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.3,
+                  "value": 1,
+                  "ease": "in"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.2,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares-square-hold",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "square-hold",
+          "module": "rect",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "width": 90,
+            "height": 90,
+            "radius": 12,
+            "color": "#bc8cff",
+            "y": 830,
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 420
+                },
+                {
+                  "t": 3.5,
+                  "value": 1560,
+                  "ease": "hold"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 0
+                },
+                {
+                  "t": 5.3,
+                  "value": 180,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 3.8,
+                  "value": 1
+                },
+                {
+                  "t": 4.5,
+                  "value": 1.6,
+                  "ease": "out"
+                },
+                {
+                  "t": 5.3,
+                  "value": 1,
+                  "ease": "in"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 6.2,
+                  "value": 1
+                },
+                {
+                  "t": 7,
+                  "value": 0
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-linear",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "name-linear",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "\"linear\"",
+            "x": 120,
+            "y": 160,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-in",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "name-in",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "\"in\"",
+            "x": 120,
+            "y": 330,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-out",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "name-out",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "\"out\"",
+            "x": 120,
+            "y": 500,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-inOut",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "name-inOut",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "\"inOut\"",
+            "x": 120,
+            "y": 670,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-name-hold",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "name-hold",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "\"hold\"",
+            "x": 120,
+            "y": 840,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "hidden": true,
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 7,
+          "params": {
+            "text": "keyframes: the same move with each ease, then scale, rotation and opacity",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

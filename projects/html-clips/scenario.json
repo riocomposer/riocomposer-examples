@@ -1,0 +1,20 @@
+{
+  "title": "HTML clips: select one, drag one later, undo, and see them drawn",
+  "trust": true,
+  "steps": [
+    { "do": "click", "target": { "role": "button", "name": "title", "in": { "widget": "rio.timeline" } } },
+    { "expect": "command", "command": "rio.editorState", "path": "selected", "equals": "title" },
+    { "do": "click", "target": { "role": "tab", "name": "Inspector" } },
+    { "expect": "visible", "target": { "role": "heading", "name": "title", "in": { "widget": "rio.inspector" } } },
+
+    { "do": "drag", "from": { "role": "button", "name": "note", "in": { "widget": "rio.timeline" } }, "by": { "x": 80, "y": 0 } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=note].start", "notEquals": 0 },
+    { "do": "click", "target": { "role": "button", "name": "Undo", "in": { "part": "bottom" } } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=note].start", "equals": 0 },
+
+    { "do": "run", "command": "rio.seek", "args": { "time": 2 } },
+    { "expect": "text", "target": { "text": "drawn", "in": { "widget": "rio.viewport" } }, "contains": "/3 drawn", "notContains": "not drawn" },
+    { "do": "screenshot", "name": "viewport-at-2s", "in": { "widget": "rio.viewport" } },
+    { "expect": "noErrors" }
+  ]
+}

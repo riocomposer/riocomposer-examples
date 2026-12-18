@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1920, height=1080">
+    <script src="gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #101014;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+      }
+      /* The square starts 200px from the left edge, vertically centred. */
+      #square {
+        position: absolute;
+        left: 200px;
+        top: 440px;
+        width: 200px;
+        height: 200px;
+        border-radius: 24px;
+        background: #ff5a36;
+        font-size: 40px;
+        line-height: 200px;
+        text-align: center;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- The video: 1920x1080, 1.5 seconds long. -->
+    <div data-hf-id="hf-199x" id="root" data-composition-id="main" data-start="0" data-duration="1.5" data-width="1920" data-height="1080">
+      <!-- A clip: visible from 0s for 1.5s, on lane 0 of the editor's timeline. -->
+      <div style="font-size: 52px" data-hf-id="hf-vj8e" id="square" class="clip" data-start="0" data-duration="1.5" data-track-index="0" data-media-start="0">
+        Hello World
+      </div>
+    </div>
+
+    <script>
+      // A paused timeline: HyperFrames moves it to an exact time for every frame.
+      const tl = gsap.timeline({ paused: true });
+
+      // One trip right takes 0.375s (x: 0 -> 1320px, so it stops 200px from the right edge).
+      // yoyo plays every other trip backwards; repeat: 3 adds 3 more trips,
+      // so 4 trips x 0.375s = exactly 1.5s, ending back on the left: a seamless loop.
+      tl.to(
+        "#square",
+        { x: 1320, duration: 0.375, ease: "power2.inOut", yoyo: true, repeat: 3 },
+        0,
+      );
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

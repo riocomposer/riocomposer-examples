@@ -1,0 +1,163 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#101014"
+          }
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "clips": [
+        {
+          "id": "square",
+          "module": "rect",
+          "start": 0,
+          "duration": 4,
+          "params": {
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 200
+                },
+                {
+                  "t": 1,
+                  "value": 1520,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 2,
+                  "value": 200,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 3,
+                  "value": 1520,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 4,
+                  "value": 200,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "y": 440,
+            "width": 200,
+            "height": 200,
+            "radius": 24,
+            "color": "#ff5a36"
+          }
+        }
+      ]
+    },
+    {
+      "id": "label",
+      "clips": [
+        {
+          "id": "hello",
+          "module": "text",
+          "start": 0,
+          "duration": 4,
+          "params": {
+            "text": "Hello World",
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 200
+                },
+                {
+                  "t": 1,
+                  "value": 1520,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 2,
+                  "value": 200,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 3,
+                  "value": 1520,
+                  "ease": "inOut"
+                },
+                {
+                  "t": 4,
+                  "value": 200,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "y": 512,
+            "size": 52,
+            "weight": 400,
+            "color": "#000000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "star",
+      "clips": [
+        {
+          "id": "star",
+          "module": "image",
+          "start": 4,
+          "duration": 4,
+          "params": {
+            "src": "assets/star.svg",
+            "x": 840,
+            "y": 420,
+            "width": 240,
+            "height": 240,
+            "scale": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                },
+                {
+                  "t": 4,
+                  "value": 1.5,
+                  "ease": "inOut"
+                }
+              ]
+            },
+            "rotation": {
+              "keyframes": [
+                {
+                  "t": 0.5,
+                  "value": 0
+                },
+                {
+                  "t": 4,
+                  "value": 360,
+                  "ease": "inOut"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

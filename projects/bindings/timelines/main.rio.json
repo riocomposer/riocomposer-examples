@@ -1,0 +1,208 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "track",
+      "clips": [
+        {
+          "id": "rail",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 160,
+            "y": 300,
+            "width": 1600,
+            "height": 40,
+            "radius": 20,
+            "color": "#21262d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bound-progress-bar",
+      "clips": [
+        {
+          "id": "progress-bar",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 160,
+            "y": 300,
+            "height": 40,
+            "radius": 20,
+            "color": "#3fb950",
+            "width": {
+              "bind": "clip.progress",
+              "map": {
+                "to": [
+                  40,
+                  1600
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bound-spinner",
+      "clips": [
+        {
+          "id": "spinner",
+          "module": "rect",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "x": 200,
+            "y": 620,
+            "width": 340,
+            "height": 60,
+            "radius": 30,
+            "color": "#58a6ff",
+            "rotation": {
+              "bind": "time",
+              "map": {
+                "from": [
+                  0,
+                  1
+                ],
+                "to": [
+                  0,
+                  90
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bound-late-square",
+      "clips": [
+        {
+          "id": "late-square",
+          "module": "rect",
+          "start": 2,
+          "duration": 4,
+          "params": {
+            "x": 1100,
+            "y": 560,
+            "width": 180,
+            "height": 180,
+            "radius": 24,
+            "color": "#ff7b72",
+            "opacity": {
+              "bind": "clip.time",
+              "map": {
+                "from": [
+                  0,
+                  2
+                ],
+                "to": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "bindings: a param follows a source instead of keyframes",
+            "x": 120,
+            "y": 60,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-bar-label",
+      "clips": [
+        {
+          "id": "bar-label",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "width ← \"clip.progress\" mapped to [40, 1600]",
+            "x": 160,
+            "y": 220,
+            "size": 40,
+            "color": "#3fb950",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-spin-label",
+      "clips": [
+        {
+          "id": "spin-label",
+          "module": "text",
+          "start": 0,
+          "duration": 6,
+          "params": {
+            "text": "rotation ← \"time\", 90° a second",
+            "x": 160,
+            "y": 880,
+            "size": 40,
+            "color": "#58a6ff",
+            "weight": 500
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels-late-label",
+      "clips": [
+        {
+          "id": "late-label",
+          "module": "text",
+          "start": 2,
+          "duration": 4,
+          "params": {
+            "text": "opacity ← \"clip.time\" over its first 2 s",
+            "x": 960,
+            "y": 880,
+            "size": 40,
+            "color": "#ff7b72",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

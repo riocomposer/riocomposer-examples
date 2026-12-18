@@ -1,0 +1,146 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "markers": [
+    {
+      "id": "intro",
+      "at": 1,
+      "note": "the title comes in"
+    },
+    {
+      "id": "reveal",
+      "at": 3.5,
+      "note": "the box appears"
+    },
+    {
+      "id": "outro",
+      "at": 6,
+      "note": "the box lands; the last line comes in"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "clips": [
+        {
+          "id": "box",
+          "module": "rect",
+          "start": {
+            "at": "marker:reveal"
+          },
+          "duration": 4,
+          "params": {
+            "y": 640,
+            "width": 220,
+            "height": 220,
+            "radius": 28,
+            "color": "#ff5470",
+            "x": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 200
+                },
+                {
+                  "t": {
+                    "at": "marker:outro"
+                  },
+                  "value": 1500,
+                  "ease": "inOut"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": {
+            "at": "marker:intro"
+          },
+          "duration": 2,
+          "params": {
+            "text": "Starts on marker \"intro\"",
+            "x": 160,
+            "y": 200,
+            "size": 88,
+            "weight": 800
+          }
+        },
+        {
+          "id": "subtitle",
+          "module": "text",
+          "start": {
+            "at": "clip:title.end",
+            "offset": 0.25
+          },
+          "duration": 2,
+          "params": {
+            "text": "…and this one 0.25 s after the title ends",
+            "x": 160,
+            "y": 330,
+            "size": 56,
+            "color": "#c9d1d9"
+          }
+        },
+        {
+          "id": "outro",
+          "module": "text",
+          "start": {
+            "at": "marker:outro",
+            "offset": -0.3
+          },
+          "duration": 2,
+          "params": {
+            "text": "0.3 s before \"outro\"",
+            "x": 1100,
+            "y": 200,
+            "size": 72,
+            "color": "#ffb020",
+            "weight": 700
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "note",
+          "module": "text",
+          "start": 0,
+          "duration": 8,
+          "params": {
+            "text": "anchors: clips and keyframes follow markers and other clips",
+            "x": 120,
+            "y": 980,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

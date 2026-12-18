@@ -1,0 +1,17 @@
+{
+  "title": "Keyframes: open a track's rows, drag a diamond, delete one",
+  "steps": [
+    { "do": "click", "target": { "role": "button", "name": "Show the keyframes of squares-square-hold" } },
+    { "expect": "visible", "target": { "role": "group", "name": "x keyframes" } },
+    { "do": "screenshot", "name": "rows-open", "in": { "widget": "rio.timeline" } },
+
+    { "do": "drag", "from": { "role": "button", "name": "x keyframe of square-hold at 3.5s" }, "by": { "x": -60, "y": 0 } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=square-hold].params.x.keyframes.1.t", "notEquals": 3.5 },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=square-hold].params.x.keyframes.1.value", "equals": 1560 },
+
+    { "do": "click", "target": { "role": "button", "name": "x keyframe of square-hold at 0.5s" } },
+    { "do": "press", "key": "Delete" },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "[id=square-hold].params.x.keyframes.0.value", "equals": 1560 },
+    { "expect": "noErrors" }
+  ]
+}

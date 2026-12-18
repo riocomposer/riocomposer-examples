@@ -48,6 +48,14 @@
           },
           "note": {
             "type": "string"
+          },
+          "cue": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {},
+            "description": "Values this marker gives to params that follow cues, by param name, e.g. { \"focus\": \"BR\" }."
           }
         },
         "required": [
@@ -68,6 +76,10 @@
           },
           "name": {
             "type": "string"
+          },
+          "hidden": {
+            "description": "A hidden track is not drawn, in the viewport or in renders.",
+            "type": "boolean"
           },
           "clips": {
             "type": "array",
@@ -120,6 +132,59 @@
                     "type": "string"
                   },
                   "additionalProperties": {}
+                },
+                "effects": {
+                  "description": "Shader passes on the clip's picture, in order.",
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "module": {
+                        "type": "string",
+                        "minLength": 1,
+                        "description": "An effect module, e.g. \"blur\"."
+                      },
+                      "params": {
+                        "type": "object",
+                        "propertyNames": {
+                          "type": "string"
+                        },
+                        "additionalProperties": {}
+                      }
+                    },
+                    "required": [
+                      "module"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "transition": {
+                  "description": "How this clip arrives over the clip before it on the same track.",
+                  "type": "object",
+                  "properties": {
+                    "module": {
+                      "type": "string",
+                      "minLength": 1,
+                      "description": "A transition module, e.g. \"crossfade\" or \"wipe\"."
+                    },
+                    "duration": {
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "description": "Seconds, from the clip's start."
+                    },
+                    "params": {
+                      "type": "object",
+                      "propertyNames": {
+                        "type": "string"
+                      },
+                      "additionalProperties": {}
+                    }
+                  },
+                  "required": [
+                    "module",
+                    "duration"
+                  ],
+                  "additionalProperties": false
                 }
               },
               "required": [

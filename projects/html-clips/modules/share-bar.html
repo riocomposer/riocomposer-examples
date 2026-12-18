@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<script type="application/json" id="rio-module">
+{
+  "title": "Share bar",
+  "description": "A labelled bar filled to a share between 0 and 1.",
+  "params": {
+    "label": { "type": "string", "default": "Share of the world's silicon" },
+    "value": { "type": "string", "default": "62%", "description": "The text shown at the end of the bar." },
+    "share": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.62 },
+    "color": { "type": "string", "default": "#58a6ff" }
+  }
+}
+</script>
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; background: transparent; font-family: -apple-system, "Helvetica Neue", sans-serif; color: #f0f6fc; }
+  .wrap { position: absolute; left: 160px; top: 400px; width: 1600px; }
+  .label { font-size: 56px; font-weight: 700; margin-bottom: 28px; }
+  .rail { position: relative; height: 96px; border-radius: 48px; background: #21262d; overflow: hidden; }
+  .fill { position: absolute; inset: 0 auto 0 0; width: calc(var(--share) * 100%); border-radius: 48px; background: var(--color); }
+  .value { margin-top: 24px; font-size: 96px; font-weight: 800; color: var(--color); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="label" data-rio-text="label"></div>
+    <div class="rail"><div class="fill"></div></div>
+    <div class="value" data-rio-text="value"></div>
+  </div>
+</body>
+</html>

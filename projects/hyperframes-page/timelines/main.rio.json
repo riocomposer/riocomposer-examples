@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "page",
+      "clips": [
+        {
+          "id": "square",
+          "module": "moving-square",
+          "start": 0,
+          "duration": 3,
+          "params": {},
+          "effects": [
+            {
+              "module": "vignette",
+              "params": {
+                "amount": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titles",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 3,
+          "params": {
+            "text": "An unchanged HyperFrames page, in Rio",
+            "x": 160,
+            "y": 140,
+            "size": 72,
+            "weight": 800,
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "note",
+          "module": "text",
+          "start": 0,
+          "duration": 3,
+          "params": {
+            "text": "its own GSAP timeline, moved to the clip's time · Rio's vignette and title on top",
+            "x": 120,
+            "y": 980,
+            "size": 40,
+            "color": "#c9d1d9",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}

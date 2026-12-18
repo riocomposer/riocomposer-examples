@@ -1,0 +1,11 @@
+{
+  "$schema": "../../.rio/schemas/project.schema.json",
+  "format": 1,
+  "name": "cues-and-follow",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "timeline": "timelines/main.rio.json",
+  "script": "script.md",
+  "words": "narration/words.json"
+}

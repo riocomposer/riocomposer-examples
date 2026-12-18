@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 3,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 12,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "captions",
+      "clips": [
+        {
+          "id": "cap-word",
+          "module": "text",
+          "start": {
+            "at": "marker:word",
+            "offset": -0.2
+          },
+          "duration": 2.2,
+          "params": {
+            "text": "on its word",
+            "x": 160,
+            "y": 380,
+            "size": 96,
+            "weight": 800,
+            "color": "#58a6ff",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.25,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cap-voice",
+          "module": "text",
+          "start": {
+            "at": "marker:voice",
+            "offset": -0.2
+          },
+          "duration": 2.2,
+          "params": {
+            "text": "follow the voice",
+            "x": 160,
+            "y": 540,
+            "size": 96,
+            "weight": 800,
+            "color": "#3fb950",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.25,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cap-hand",
+          "module": "text",
+          "start": {
+            "at": "marker:hand",
+            "offset": -0.2
+          },
+          "duration": 2.2,
+          "params": {
+            "text": "nothing moved by hand",
+            "x": 160,
+            "y": 700,
+            "size": 96,
+            "weight": 800,
+            "color": "#ffb020",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.25,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "clips": [
+        {
+          "id": "note",
+          "module": "text",
+          "start": 0,
+          "duration": 12,
+          "params": {
+            "text": "narration markers: script.md words carry markers; clips anchor to them",
+            "x": 120,
+            "y": 980,
+            "size": 40,
+            "color": "#8b949e",
+            "weight": 500
+          }
+        }
+      ]
+    }
+  ]
+}
