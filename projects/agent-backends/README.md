@@ -4,7 +4,7 @@ The chat can run on **pi**, **Claude Code** or **Codex**. The window looks and w
 
 ## Try it
 
-Open Settings and set the backend. The chats reopen on it, and the footer under the chat input names it ("Claude Code · haiku"):
+Click the agent's name under the chat input (**pi**, **Claude Code**, **Codex**): the list says which are ready ("Claude Pro plan", "Not logged in", "Not installed"). Picking one that is ready switches the chats to it; picking one that isn't shows what to do, with the command to copy and **Check now**. The setting behind it is `agent.backend`; you can also set it in Settings. The chats reopen on it, and the footer names it ("Claude Code · haiku"):
 
 ```json
 { "agent": { "backend": "claude-code" } }

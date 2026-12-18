@@ -8,8 +8,13 @@
     { "text": "Done: the background now runs 6 seconds." }
   ],
   "steps": [
-    { "expect": "visible", "target": { "role": "button", "name": "pi", "exact": false, "in": { "part": "right" } } },
-    { "do": "click", "target": { "role": "button", "name": "pi", "exact": false, "in": { "part": "right" } } },
+    { "expect": "visible", "target": { "role": "button", "name": "Agent", "in": { "part": "right" } } },
+    { "do": "click", "target": { "role": "button", "name": "Agent", "in": { "part": "right" } } },
+    { "expect": "visible", "target": { "text": "Claude Code" } },
+    { "expect": "visible", "target": { "text": "Codex" } },
+    { "do": "screenshot", "name": "agent-picker" },
+    { "do": "press", "key": "Escape" },
+    { "do": "click", "target": { "role": "button", "name": "Model", "in": { "part": "right" } } },
     { "do": "fill", "target": { "role": "searchbox" }, "text": "provider" },
     { "expect": "visible", "target": { "role": "button", "name": "Connect a provider or log in…" } },
     { "do": "press", "key": "Escape" },
