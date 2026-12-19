@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 4,
+  "tracks": [
+    {
+      "id": "background",
+      "clips": [
+        {
+          "id": "bg",
+          "module": "rect",
+          "start": 0,
+          "duration": 25.0,
+          "params": {
+            "width": 1920,
+            "height": 1080,
+            "color": "#0b0b0f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "clips": [
+        {
+          "id": "chart-straight",
+          "module": "cement-chart",
+          "start": 0,
+          "duration": 9.3
+        },
+        {
+          "id": "chart-on-words",
+          "module": "cement-chart",
+          "start": 10.5,
+          "duration": 14.5,
+          "beats": {
+            "china": {
+              "at": "marker:china"
+            },
+            "india": {
+              "at": "marker:india"
+            },
+            "vietnam": {
+              "at": "marker:vietnam"
+            },
+            "us": {
+              "at": "marker:us"
+            },
+            "turkiye": {
+              "at": "marker:turkiye"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "captions",
+      "clips": [
+        {
+          "id": "caption-straight",
+          "module": "text",
+          "start": 0,
+          "duration": 9.3,
+          "params": {
+            "text": "No beats: the composition plays straight through",
+            "x": 160,
+            "y": 990,
+            "size": 32,
+            "weight": 500,
+            "color": "#8b949e"
+          }
+        },
+        {
+          "id": "caption-on-words",
+          "module": "text",
+          "start": 10.5,
+          "duration": 14.5,
+          "params": {
+            "text": "Beats on the narration's words: each country waits for its word",
+            "x": 160,
+            "y": 990,
+            "size": 32,
+            "weight": 500,
+            "color": "#8b949e"
+          }
+        }
+      ]
+    }
+  ]
+}

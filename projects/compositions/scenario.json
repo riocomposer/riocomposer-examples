@@ -1,0 +1,36 @@
+{
+  "title": "Compositions: open one, make a beat, go back, drag it onto the timeline and give it a beat",
+  "steps": [
+    { "do": "click", "target": { "role": "button", "name": "Compositions" } },
+    { "expect": "visible", "target": { "role": "button", "name": "Composition cement-chart" } },
+    { "do": "screenshot", "name": "compositions-widget", "in": { "part": "left" } },
+
+    { "do": "click", "target": { "role": "button", "name": "Composition cement-chart" } },
+    { "expect": "visible", "target": { "role": "navigation", "name": "Composition" } },
+    { "expect": "command", "command": "rio.compositions", "path": "open", "equals": "cement-chart" },
+    { "expect": "visible", "target": { "role": "button", "name": "Beat india", "in": { "widget": "rio.timeline" } } },
+    { "do": "screenshot", "name": "composition-open", "in": { "part": "bottom" } },
+
+    { "do": "click", "target": { "role": "button", "name": "Beat us", "in": { "widget": "rio.timeline" } }, "count": 2 },
+    { "expect": "file", "file": "timelines/cement-chart.rio.json", "path": "[id=us].beat", "notEquals": true },
+    { "do": "click", "target": { "role": "button", "name": "Undo", "in": { "part": "bottom" } } },
+    { "expect": "file", "file": "timelines/cement-chart.rio.json", "path": "[id=us].beat", "equals": true },
+
+    { "do": "click", "target": { "role": "button", "name": "main", "in": { "role": "navigation", "name": "Composition" } } },
+    { "expect": "command", "command": "rio.compositions", "path": "open", "equals": "main" },
+
+    { "do": "drag", "from": { "role": "button", "name": "Composition cement-chart" }, "to": { "role": "group", "name": "Track captions", "in": { "widget": "rio.timeline" } } },
+    { "expect": "visible", "target": { "role": "group", "name": "Track cement-chart", "in": { "widget": "rio.timeline" } } },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "tracks.3.clips.0.duration", "equals": 9.3 },
+    { "expect": "command", "command": "rio.compositions", "path": "open", "equals": "main" },
+
+    { "do": "click", "target": { "text": "Inspector", "in": { "part": "right" } } },
+    { "do": "click", "target": { "role": "button", "name": "Edit india" } },
+    { "do": "fill", "target": { "role": "textbox", "in": { "role": "group", "name": "india" } }, "text": "india - 0.2" },
+    { "do": "press", "key": "Enter" },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "tracks.3.clips.0.beats.india.at", "equals": "marker:india" },
+    { "expect": "file", "file": "timelines/main.rio.json", "path": "tracks.3.clips.0.beats.india.offset", "equals": -0.2 },
+    { "do": "screenshot", "name": "beats-in-inspector", "in": { "part": "right" } },
+    { "expect": "noErrors" }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "$schema": "../../../.rio/schemas/timeline.schema.json",
+  "format": 4,
+  "markers": [
+    {
+      "id": "china",
+      "at": 0.8,
+      "beat": true,
+      "note": "China comes in"
+    },
+    {
+      "id": "india",
+      "at": 2.3,
+      "beat": true,
+      "note": "India comes in"
+    },
+    {
+      "id": "vietnam",
+      "at": 3.8,
+      "beat": true,
+      "note": "Vietnam comes in"
+    },
+    {
+      "id": "us",
+      "at": 5.3,
+      "beat": true,
+      "note": "United States comes in"
+    },
+    {
+      "id": "turkiye",
+      "at": 6.8,
+      "beat": true,
+      "note": "Türkiye comes in"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "title",
+      "clips": [
+        {
+          "id": "title",
+          "module": "text",
+          "start": 0,
+          "duration": 9.3,
+          "params": {
+            "text": "Cement made in 2023, million tonnes (approx.)",
+            "x": 160,
+            "y": 150,
+            "size": 48,
+            "weight": 600,
+            "color": "#8b949e",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.6,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "china-label",
+      "name": "China label",
+      "clips": [
+        {
+          "id": "china-label",
+          "module": "text",
+          "start": {
+            "at": "marker:china"
+          },
+          "duration": 8.5,
+          "params": {
+            "text": "China",
+            "x": 160,
+            "y": 312,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "china-bar",
+      "name": "China bar",
+      "clips": [
+        {
+          "id": "china-bar",
+          "module": "rect",
+          "start": {
+            "at": "marker:china"
+          },
+          "duration": 8.5,
+          "params": {
+            "x": 560,
+            "y": 300,
+            "height": 80,
+            "radius": 10,
+            "color": "#ff5a36",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 0.1,
+                  "value": 1
+                },
+                {
+                  "t": 1.0,
+                  "value": 1050,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "china-value",
+      "name": "China value",
+      "clips": [
+        {
+          "id": "china-value",
+          "module": "text",
+          "start": {
+            "at": "marker:china"
+          },
+          "duration": 8.5,
+          "params": {
+            "text": "2,100",
+            "x": 1634,
+            "y": 312,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.8,
+                  "value": 0
+                },
+                {
+                  "t": 1.2,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "india-label",
+      "name": "India label",
+      "clips": [
+        {
+          "id": "india-label",
+          "module": "text",
+          "start": {
+            "at": "marker:india"
+          },
+          "duration": 7.0,
+          "params": {
+            "text": "India",
+            "x": 160,
+            "y": 442,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "india-bar",
+      "name": "India bar",
+      "clips": [
+        {
+          "id": "india-bar",
+          "module": "rect",
+          "start": {
+            "at": "marker:india"
+          },
+          "duration": 7.0,
+          "params": {
+            "x": 560,
+            "y": 430,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 0.1,
+                  "value": 1
+                },
+                {
+                  "t": 1.0,
+                  "value": 205,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "india-value",
+      "name": "India value",
+      "clips": [
+        {
+          "id": "india-value",
+          "module": "text",
+          "start": {
+            "at": "marker:india"
+          },
+          "duration": 7.0,
+          "params": {
+            "text": "410",
+            "x": 789,
+            "y": 442,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.8,
+                  "value": 0
+                },
+                {
+                  "t": 1.2,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vietnam-label",
+      "name": "Vietnam label",
+      "clips": [
+        {
+          "id": "vietnam-label",
+          "module": "text",
+          "start": {
+            "at": "marker:vietnam"
+          },
+          "duration": 5.5,
+          "params": {
+            "text": "Vietnam",
+            "x": 160,
+            "y": 572,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vietnam-bar",
+      "name": "Vietnam bar",
+      "clips": [
+        {
+          "id": "vietnam-bar",
+          "module": "rect",
+          "start": {
+            "at": "marker:vietnam"
+          },
+          "duration": 5.5,
+          "params": {
+            "x": 560,
+            "y": 560,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 0.1,
+                  "value": 1
+                },
+                {
+                  "t": 1.0,
+                  "value": 60,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vietnam-value",
+      "name": "Vietnam value",
+      "clips": [
+        {
+          "id": "vietnam-value",
+          "module": "text",
+          "start": {
+            "at": "marker:vietnam"
+          },
+          "duration": 5.5,
+          "params": {
+            "text": "120",
+            "x": 644,
+            "y": 572,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.8,
+                  "value": 0
+                },
+                {
+                  "t": 1.2,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "us-label",
+      "name": "United States label",
+      "clips": [
+        {
+          "id": "us-label",
+          "module": "text",
+          "start": {
+            "at": "marker:us"
+          },
+          "duration": 4.0,
+          "params": {
+            "text": "United States",
+            "x": 160,
+            "y": 702,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "us-bar",
+      "name": "United States bar",
+      "clips": [
+        {
+          "id": "us-bar",
+          "module": "rect",
+          "start": {
+            "at": "marker:us"
+          },
+          "duration": 4.0,
+          "params": {
+            "x": 560,
+            "y": 690,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 0.1,
+                  "value": 1
+                },
+                {
+                  "t": 1.0,
+                  "value": 46,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "us-value",
+      "name": "United States value",
+      "clips": [
+        {
+          "id": "us-value",
+          "module": "text",
+          "start": {
+            "at": "marker:us"
+          },
+          "duration": 4.0,
+          "params": {
+            "text": "93",
+            "x": 630,
+            "y": 702,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.8,
+                  "value": 0
+                },
+                {
+                  "t": 1.2,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkiye-label",
+      "name": "Türkiye label",
+      "clips": [
+        {
+          "id": "turkiye-label",
+          "module": "text",
+          "start": {
+            "at": "marker:turkiye"
+          },
+          "duration": 2.5,
+          "params": {
+            "text": "Türkiye",
+            "x": 160,
+            "y": 832,
+            "size": 48,
+            "weight": 600,
+            "color": "#c9d1d9",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.5,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkiye-bar",
+      "name": "Türkiye bar",
+      "clips": [
+        {
+          "id": "turkiye-bar",
+          "module": "rect",
+          "start": {
+            "at": "marker:turkiye"
+          },
+          "duration": 2.5,
+          "params": {
+            "x": 560,
+            "y": 820,
+            "height": 80,
+            "radius": 10,
+            "color": "#58a6ff",
+            "width": {
+              "keyframes": [
+                {
+                  "t": 0.1,
+                  "value": 1
+                },
+                {
+                  "t": 1.0,
+                  "value": 42,
+                  "ease": "out"
+                }
+              ]
+            },
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0,
+                  "value": 0
+                },
+                {
+                  "t": 0.3,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "turkiye-value",
+      "name": "Türkiye value",
+      "clips": [
+        {
+          "id": "turkiye-value",
+          "module": "text",
+          "start": {
+            "at": "marker:turkiye"
+          },
+          "duration": 2.5,
+          "params": {
+            "text": "85",
+            "x": 626,
+            "y": 832,
+            "size": 48,
+            "weight": 600,
+            "color": "#f0f3f6",
+            "opacity": {
+              "keyframes": [
+                {
+                  "t": 0.8,
+                  "value": 0
+                },
+                {
+                  "t": 1.2,
+                  "value": 1,
+                  "ease": "out"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -56,6 +56,10 @@
             },
             "additionalProperties": {},
             "description": "Values this marker gives to params that follow cues, by param name, e.g. { \"focus\": \"BR\" }."
+          },
+          "beat": {
+            "description": "In a composition: a moment the clip placing it can trigger. The composition holds here until the clip's `beats` says to go on.",
+            "type": "boolean"
           }
         },
         "required": [
@@ -185,6 +189,39 @@
                     "duration"
                   ],
                   "additionalProperties": false
+                },
+                "beats": {
+                  "description": "When the composition this clip places reaches each of its beats, by beat id: seconds from the clip's start, or an anchor (often a script marker). The composition holds at a beat until then. Beats not listed are played straight through.",
+                  "type": "object",
+                  "propertyNames": {
+                    "type": "string"
+                  },
+                  "additionalProperties": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "at": {
+                            "type": "string",
+                            "pattern": "^(marker:[A-Za-z0-9_-]+|clip:[A-Za-z0-9_-]+\\.(start|end))$",
+                            "description": "What this time follows: \"marker:<id>\", \"clip:<id>.start\" or \"clip:<id>.end\"."
+                          },
+                          "offset": {
+                            "description": "Seconds after (or, negative, before) the anchor.",
+                            "type": "number"
+                          }
+                        },
+                        "required": [
+                          "at"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ],
+                    "description": "Seconds, or an anchor that the time follows."
+                  }
                 }
               },
               "required": [

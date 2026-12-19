@@ -25,6 +25,7 @@ Modules are code, so Rio asks before it runs this workspace's (the app asks once
 | [`narration-markers`](projects/narration-markers) | Markers in `script.md`, timed by the narration's words |
 | [`cues-and-follow`](projects/cues-and-follow) | Markers that carry cues; params that `follow` them |
 | [`silicon`](projects/silicon) | Cues driving a module: the world map flies from country to country |
+| [`compositions`](projects/compositions) | A timeline built once and placed as one clip; beats that hold it until a word in the narration |
 | [`transitions`](projects/transitions) | `crossfade`, `wipe` and `slide` |
 | [`clip-effects`](projects/clip-effects) | `blur`, `vignette` and `grade` on a clip, keyframed and stacked |
 | [`adjustment-clips`](projects/adjustment-clips) | An effect module as a clip, filtering every track below it |
@@ -53,4 +54,4 @@ Every Rio feature gets a demo here when it lands. From this folder:
 
 ## Scenarios
 
-A `scenario.json` lists steps. Each is something to do (`click`, `drag`, `press`, `type`, `fill`, `run` a command, `screenshot`) or to expect (`visible`, `text`, `command`, `file`, `model`, `noErrors`). Elements are named as a person would name them: `{ "role": "button", "name": "title", "in": { "widget": "rio.timeline" } }`. `model` scripts the agent's replies, so a scenario can test what the agent does without a real model. These demos have one: `html-clips`, `keyframes`, `adjustment-clips`, `anchors-and-markers` (the agent adds a marker after you approve it) and `agent-over-mcp` (an outside agent's change waits for OK; a `run` step with `"wait": false` goes on while the call waits).
+A `scenario.json` lists steps. Each is something to do (`click`, `drag`, `press`, `type`, `fill`, `run` a command, `screenshot`) or to expect (`visible`, `text`, `command`, `file`, `model`, `noErrors`). Elements are named as a person would name them: `{ "role": "button", "name": "title", "in": { "widget": "rio.timeline" } }`. `model` scripts the agent's replies, so a scenario can test what the agent does without a real model. These demos have one: `html-clips`, `keyframes`, `adjustment-clips`, `anchors-and-markers` (the agent adds a marker after you approve it), `compositions` (open one, make a beat, drag it onto the timeline, time a beat in the Inspector) and `agent-over-mcp` (an outside agent's change waits for OK; a `run` step with `"wait": false` goes on while the call waits).
