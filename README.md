@@ -17,6 +17,7 @@ Modules are code, so Rio asks before it runs this workspace's (the app asks once
 
 | Project | Feature |
 |---|---|
+| [`workspace-memory`](projects/workspace-memory) | Remember the selected project and timeline divider across restarts |
 | [`shapes-and-text`](projects/shapes-and-text) | The built-in `rect` and `text` modules |
 | [`images`](projects/images) | The built-in `image` module: project and workspace assets, `fit` |
 | [`keyframes`](projects/keyframes) | Keyframes and every ease; the transform params |

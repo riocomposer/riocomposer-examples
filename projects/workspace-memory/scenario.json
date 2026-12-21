@@ -1,0 +1,12 @@
+{
+  "title": "Rio remembers project changes and the timeline divider",
+  "steps": [
+    { "do": "run", "command": "rio.newProject", "args": { "name": "another-project" } },
+    { "expect": "file", "file": "../../.riocomposer/state.local.json", "path": "selectedProject", "equals": "another-project" },
+    { "do": "click", "target": { "role": "button", "name": "workspace-memory ok", "in": { "widget": "rio.workspace" } } },
+    { "expect": "file", "file": "../../.riocomposer/state.local.json", "path": "selectedProject", "equals": "workspace-memory" },
+    { "do": "drag", "from": { "title": "Drag to resize the names column" }, "by": { "x": 40, "y": 0 } },
+    { "expect": "file", "file": "../../.riocomposer/state.local.json", "path": "timeline.namesWidth", "equals": 200 },
+    { "expect": "noErrors" }
+  ]
+}
