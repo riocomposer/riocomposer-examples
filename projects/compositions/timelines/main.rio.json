@@ -4,12 +4,13 @@
   "tracks": [
     {
       "id": "background",
+      "hidden": true,
       "clips": [
         {
           "id": "bg",
           "module": "rect",
           "start": 0,
-          "duration": 25.0,
+          "duration": 25,
           "params": {
             "width": 1920,
             "height": 1080,
@@ -24,13 +25,13 @@
         {
           "id": "chart-straight",
           "module": "cement-chart",
-          "start": 0,
+          "start": 0.5,
           "duration": 9.3
         },
         {
           "id": "chart-on-words",
           "module": "cement-chart",
-          "start": 10.5,
+          "start": 10.466667,
           "duration": 14.5,
           "beats": {
             "china": {
@@ -72,7 +73,7 @@
         {
           "id": "caption-on-words",
           "module": "text",
-          "start": 10.5,
+          "start": 10.466667,
           "duration": 14.5,
           "params": {
             "text": "Beats on the narration's words: each country waits for its word",

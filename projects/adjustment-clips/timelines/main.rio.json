@@ -1,6 +1,16 @@
 {
   "$schema": "../../../.rio/schemas/timeline.schema.json",
   "format": 3,
+  "markers": [
+    {
+      "id": "m1",
+      "at": 2.566667
+    },
+    {
+      "id": "m2",
+      "at": 5
+    }
+  ],
   "tracks": [
     {
       "id": "picture",
